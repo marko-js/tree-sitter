@@ -1,5 +1,11 @@
 # @marko/tree-sitter
 
+## 0.5.1
+
+### Patch Changes
+
+- [#26](https://github.com/marko-js/tree-sitter/pull/26) [`3cc3398`](https://github.com/marko-js/tree-sitter/commit/3cc33988730b60ebeb67a6c6114287d0351eac89) Thanks [@DylanPiercey](https://github.com/DylanPiercey)! - Match htmljs-parser: an object type after a comma in a tag variable's type arguments, tuple or function type parameters (`<let/m: Map<string, { a: number }>=x/>`) no longer ends the type, which left the tag an error.
+
 ## 0.5.0
 
 ### Minor Changes
